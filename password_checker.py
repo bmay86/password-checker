@@ -9,3 +9,7 @@ password_length = len(password)
 
 # Replace password characters with * symbols for display purposes
 hidden_password = '*' * password_length
+
+# Show the user a message that doesn't reveal their actual password
+print(f'{username}, your password {hidden_password}, is {password_length} characters long')
+
